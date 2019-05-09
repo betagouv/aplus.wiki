@@ -1,5 +1,4 @@
-# Analyse de risques : A+
-
+# Analyse de risques
 
 ## Composants du système
 - Instances Atos Worldline
