@@ -19,7 +19,7 @@
 
 | Valeur Métier | Besoin de sécurité |
 | --- | ---|
-| Un travailleur social décrit une situation vulnérable et la transmet à des agents publics | ~~Disponibilité: la situation est accessible aux rapidement aux agents publics invités~~ <br> Confidentialité: la situation est uniquement accessible aux personnes invitées | 
+| Un travailleur social décrit une situation vulnérable et la transmet à des agents publics | Confidentialité: la situation est uniquement accessible aux personnes invitées | 
 | Un administrateur peut consulter l’évaluation des demandes (utilité et pertinence) | Confidentialité : les évaluations sont à diffusion limitée | 
 | Un administrateur peut consulter les statistiques | Confidentialité : les statistiques sont à diffusion limitée |
 | Un agent veut modifier les données | Les messages et informations saisies ne sont pas modifiable dans le service |
