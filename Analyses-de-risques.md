@@ -27,7 +27,7 @@
 
 | Risques | Mesure existante |
 | --- | --- |
-| Un attaquant externe accède à des informations confidentielles en usurpant l’identité du serveur | Echanges sécurisés par HTTPS. Certificat ??  |
+| Un attaquant externe accède à des informations confidentielles en usurpant l’identité du serveur | Echanges sécurisés par HTTPS  |
 | Un attaquant externe accède à un mot de passe d’un agent | Pas de mot de passe, accès par jetons d’accès par mail |
 | Un jeton est récupéré par un autre acteur | Invalidation des jetons au bout de 15 mins <br> Envoi d'un email de vérification à chaque authentification d’un utilisateur<br>Usage unique des jetons<br>Vérification des IPs |
 | Un utilisateur essaie d'accéder à une situation où il n’est pas invité | Contrôle des accès |
