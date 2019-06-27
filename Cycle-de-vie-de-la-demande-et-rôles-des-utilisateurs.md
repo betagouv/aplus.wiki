@@ -51,9 +51,9 @@ Note
 | Répondre à une demande                        | ✖ | ✖ | ✖ | ✔ | ✔ | ✔ |
 | Inviter un expert sur une demande :warning:           | ✖ | ✖ | ✖ | ✔ | ✔ | ✖ |
 | Inviter une administration sur une demande :warning:  | ✖ | ✖ | ✖ | ✖ | ✔ | ✔ |
-| Ajouter une pièce jointe :construction:       | ✖ | ✖ | ✖ | ✖ | ✔ | ✖ |
+| Ajouter une pièce jointe       | ✖ | ✖ | ✖ | ✖ | ✔ | ✖ |
 | Supprimer une pièce jointe :construction:     | ✖ | ✖ | ✖ | ✖ | ✔ | ✖ |
-| Voir une pièce jointe :construction:          | ✖ | ✖ | ✖ | ✖ | ✔ | ✖ |
+| Voir une pièce jointe         | ✖ | ✖ | ✖ | ✖ | ✔ | ✖ |
 | **Utilisateurs**|Admin Général|Admin Zone|Respo Groupe|Aidant|Agent|Expert|
 | Ajouter un utilisateur dans l'un de ses groupes | ✔ | ✔ | ✔ | ✖ | ✖ | ✖ |
 | Nommer un utilisateur aidant                  | ✔ | ✔ | ✔ | ✖ | ✖ | ✖ |
