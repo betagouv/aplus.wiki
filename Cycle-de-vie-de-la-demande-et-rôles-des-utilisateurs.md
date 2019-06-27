@@ -4,7 +4,7 @@
 
 Notes
 - Un agent ou un expert peut inviter un agent d'une autre administration sur la demande
-- Les fichiers sont supprimé après 7 jours et son 
+- Les fichiers sont supprimé après 7 jours
 
 ## Listes des rôles
 
