@@ -10,4 +10,4 @@
 - [Cycle de vie de la demande et rôles des utilisateurs](Cycle-de-vie-de-la-demande-et-rôles-des-utilisateurs)
 ## Document de références pour les outils et la sécurité d'Administration+
 - [Étude de la sécurité intrinsèque
-des langages fonctionnels : Scala](https://www.ssi.gouv.fr/uploads/IMG/pdf/LaFoSec_-_Analyse_des_langages_OCaml_F_et_Scala.pdf)
+des langages fonctionnels : Scala](https://www.ssi.gouv.fr/uploads/IMG/pdf/LaFoSec_-_Analyse_des_langages_OCaml_F_et_Scala.pdf) (Plus de détails : https://www.ssi.gouv.fr/publication/lafosec-securite-et-langages-fonctionnels/)
