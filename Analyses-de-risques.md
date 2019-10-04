@@ -41,4 +41,4 @@
 | Un administrateur système se fait voler ses accès | Ajout d'un double facteur d'authentification pour les administrateurs (Envoi d'un code par SMS) |
 | Usurpation de droits interne à l’application pour récupérer des données | Ne pas charger les données personnelles de la base de donnée <br> Renforcement des droits d'accès de chaque utilisateur en concordant avec les besoins métier des utilisateurs |
 | Un numéro NIR est réutilisé | Donner accès aux numéros NIR que pour les agents de la CPAM et la CNAV |
-| La base de donnée est attaquée | Suppression des données privées 2 semaines après la clôture du dossier <br> Limiter à 6 mois le délai maximum qu’un dossier peut rester ouvert |
+| La base de donnée est attaquée | Suppression des données privées 1 mois après la clôture du dossier <br> Limiter à 6 mois le délai maximum qu’un dossier peut rester ouvert |
