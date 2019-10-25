@@ -53,7 +53,11 @@
 - Les emails de la prod sont envoyé par Mailjet
 - La prod est hébergé sur Worldline, les infos de prod lié à Worldline ne sont pas documentable en public
 - Les exceptions en prod sont renvoyé sur sentry.io
-
+## Navigateurs
+- Navigateurs cible
+   - Internet Explorer 11
+   - Chrome
+   - Firefox
 
 # Règles à départager 
 - [Julien] : Je ne suis pas fan du ! sur les Boolean, je le trouve peux lisible, je préfère utiliser des expressions plus expressive (quitte à utiliser "== false")
