@@ -47,5 +47,16 @@
 - Version de demo sur : http://demo-aplus.beta.gouv.fr
 - Les emails de la démo arrive sur : https://debugmail.io
 - La démo est hébergé sur Heroku
+- Les exceptions en demo sont renvoyé sur sentry.io
+## Prod
+- L'URL de prod est : https://aplus.beta.gouv.fr
+- Les emails de la prod sont envoyé par Mailjet
+- La prod est hébergé sur Worldline, les infos de prod lié à Worldline ne sont pas documentable en public
+- Les exceptions en prod sont renvoyé sur sentry.io
+
+
+# Rêgle à départager 
+- [Julien] : Je ne suis pas fan du ! sur les Boolean, je le trouve peux lisible, je préfère utiliser des expressions plus expressive (quitte à utiliser "== false")
+
 
 
