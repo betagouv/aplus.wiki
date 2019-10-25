@@ -55,7 +55,7 @@
 - Les exceptions en prod sont renvoyé sur sentry.io
 
 
-# Rêgle à départager 
+# Règles à départager 
 - [Julien] : Je ne suis pas fan du ! sur les Boolean, je le trouve peux lisible, je préfère utiliser des expressions plus expressive (quitte à utiliser "== false")
 
 
