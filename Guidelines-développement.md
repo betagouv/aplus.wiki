@@ -6,9 +6,11 @@
 - Gérer les erreurs immédiatement, écrire l'action ensuite
 - Utiliser le router de Play pour la gestion des URLs : https://www.playframework.com/documentation/2.7.x/ScalaRouting
 
-# Logique de développement
+# Concept de développement
 - Utiliser un maximum de fonction pure
-- Separation of concerns : https://en.wikipedia.org/wiki/Separation_of_concerns
+- Séparation des préoccupations (Separation of concerns) : https://fr.wikipedia.org/wiki/S%C3%A9paration_des_pr%C3%A9occupations
+- Convention plutôt que configuration (Convention over configuration) : https://fr.wikipedia.org/wiki/Convention_plut%C3%B4t_que_configuration
+- The Boy Scout Rule : "Always leave the campground cleaner than you found it." https://www.oreilly.com/library/view/97-things-every/9780596809515/ch08.html
 
 # CSS
 - Utiliser BEM pour écrire du CSS http://getbem.com/introduction/
