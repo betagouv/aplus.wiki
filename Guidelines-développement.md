@@ -1,7 +1,10 @@
 > Ces guidelines sont là pour nous simplifier la vie sur le longtemps terme.
 
 # Scala
-- Log des événements avec eventLogger, pas d'informations personnelles de l'usager dans les logs (mais les ids doivent être loggué pour recoupé)
+- Log des événements avec eventService, pas d'informations personnelles de l'usager dans les logs (mais les ids doivent être loggué pour recoupé). Le nom d'un utilisateur peut être mentionné.
+   - Info : action normal
+   - Warn : quelque chose de bizarre c'est passé mais on continue l'execution
+   - Error : une erreur c'est produite et on a refusé de faire l'action
 - Vérifier la matrice des droits : https://github.com/betagouv/aplus/wiki/Cycle-de-vie-de-la-demande-et-r%C3%B4les-des-utilisateurs#listes-des-r%C3%B4les
 - Gérer les erreurs immédiatement, écrire l'action ensuite
 - Utiliser le router de Play pour la gestion des URLs : https://www.playframework.com/documentation/2.7.x/ScalaRouting
