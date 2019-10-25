@@ -1,0 +1,46 @@
+> Ces guidelines sont là pour nous simplifier la vie sur le longtemps terme.
+
+# Scala
+- Log des événements avec eventLogger, pas d'informations personnelles de l'usager dans les logs (mais les ids doivent être loggué pour recoupé)
+- Vérifier la matrice des droits : https://github.com/betagouv/aplus/wiki/Cycle-de-vie-de-la-demande-et-r%C3%B4les-des-utilisateurs#listes-des-r%C3%B4les
+- Gérer les erreurs immédiatement, écrire l'action ensuite
+- Utiliser le router de Play pour la gestion des URLs : https://www.playframework.com/documentation/2.7.x/ScalaRouting
+
+# Logique de développement
+- Utiliser un maximum de fonction pure
+- Separation of concerns : https://en.wikipedia.org/wiki/Separation_of_concerns
+
+# CSS
+- Utiliser BEM pour écrire du CSS http://getbem.com/introduction/
+- Mettre un maximum de code CSS dans des fichiers .css
+- Utiliser des éléments CSS compatible Internet Explorer 11 
+   - https://caniuse.com/
+   - Les var ne sont pas dispo
+   - Flexbox est dispo
+
+# Javascript
+- Privilégier le Javascript Vanille
+- Utiliser le router Javascript de Play : https://www.playframework.com/documentation/2.7.x/ScalaJavascriptRouting
+
+# Git
+- Branche
+   - master : version de dev : déployé automatiquement sur http://demo-aplus.beta.gouv.fr
+   - prod : version de prod : déployé manuellement : PR mergé en fast-forward depuis master
+- Une branche pour chaque développement 
+   - feature/feature-name : Ajout d'un nouvelle fonctionnalité
+   - task/task-name : Refactoring ou modification d'une fonctionnalité existante
+   - fix/fix-name : Correction d'un bug
+- Pull request pour chaque développement
+   - On peut regrouper dans une même PR des taches ou fonctionnalités similiares
+   - Une PR ne peut pas représenter plus d'une journée de boulot (sans inclure les reviews)
+   - Nom de la "Nom de la fonctionnalité/tache" -> Un truc facile à mettre dans un Changelog
+   - Dans le descriptif de la PR : mettre la liste des changements et des éléments à tester pour le reviewer (des screenshots peuvent aider)
+  
+
+# Infos
+## Demo
+- Version de demo sur : http://demo-aplus.beta.gouv.fr
+- Les emails de la démo arrive sur : https://debugmail.io
+- La démo est hébergé sur Heroku
+
+
