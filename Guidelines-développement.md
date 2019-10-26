@@ -8,6 +8,9 @@
 - Vérifier la matrice des droits : https://github.com/betagouv/aplus/wiki/Cycle-de-vie-de-la-demande-et-r%C3%B4les-des-utilisateurs#listes-des-r%C3%B4les
 - Gérer les erreurs immédiatement, écrire l'action ensuite
 - Utiliser le router de Play pour la gestion des URLs : https://www.playframework.com/documentation/2.7.x/ScalaRouting
+- Les noms de variables, API sont en anglais (sauf les termes francais intraduisibles)
+- Les urls de l'applications sont en francais (/utilisateurs) 
+  - Il y a des migrations à faire au fur et à mesure
 
 # Concept de développement
 - Utiliser un maximum de fonction pure
