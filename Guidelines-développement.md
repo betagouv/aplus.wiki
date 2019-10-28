@@ -8,7 +8,7 @@
 - Vérifier la matrice des droits : https://github.com/betagouv/aplus/wiki/Cycle-de-vie-de-la-demande-et-r%C3%B4les-des-utilisateurs#listes-des-r%C3%B4les
 - Gérer les erreurs immédiatement, écrire l'action ensuite
 - Utiliser le router de Play pour la gestion des URLs : https://www.playframework.com/documentation/2.7.x/ScalaRouting
-- Les urls de l'applications sont en francais (/utilisateurs) 
+- Les urls publiques de l'applications sont en francais (/utilisateurs), le reste est en anglais.
   - Il y a des migrations à faire au fur et à mesure
 
 # Concept de développement
@@ -16,7 +16,7 @@
 - Séparation des préoccupations (Separation of concerns) : https://fr.wikipedia.org/wiki/S%C3%A9paration_des_pr%C3%A9occupations
 - Convention plutôt que configuration (Convention over configuration) : https://fr.wikipedia.org/wiki/Convention_plut%C3%B4t_que_configuration
 - The Boy Scout Rule : "Always leave the campground cleaner than you found it." https://www.oreilly.com/library/view/97-things-every/9780596809515/ch08.html
-- Les noms de variables, API sont en anglais(sauf les termes francais intraduisibles) et très explicite (éviter les abréviations)
+- Les noms de variables, noms de méthodes sont en anglais(sauf les termes francais intraduisibles) et très explicite (éviter les abréviations)
 
 # CSS
 - Utiliser BEM pour écrire du CSS http://getbem.com/introduction/
@@ -35,9 +35,9 @@
    - master : version de dev : déployé automatiquement sur http://demo-aplus.beta.gouv.fr
    - prod : version de prod : déployé manuellement : PR mergé en fast-forward depuis master
 - Une branche pour chaque développement 
-   - feature/feature-name : Ajout d'un nouvelle fonctionnalité
-   - task/task-name : Refactoring ou modification d'une fonctionnalité existante
-   - fix/fix-name : Correction d'un bug
+   - feature/123-feature-name-card : Ajout d'un nouvelle fonctionnalité
+   - task/234-task-name : Refactoring ou modification d'une fonctionnalité existante
+   - fix/125-fix-name : Correction d'un bug
 - Pull request pour chaque développement
    - On peut regrouper dans une même PR des taches ou fonctionnalités similiares
    - Une PR ne peut pas représenter plus d'une journée de boulot (sans inclure les reviews)
