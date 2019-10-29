@@ -65,5 +65,5 @@
 # Règles à départager 
 - [Julien] : Je ne suis pas fan du ! sur les Boolean, je le trouve peux lisible, je préfère utiliser des expressions plus expressive (quitte à utiliser "== false")
 - [Julien] : Utiliser des templates twirl pour la génération d'email ?
-
+- [Julien] : J'aime bien limité le nombre de fichiers (et avoir des petits fichiers aussi ;)
 
