@@ -66,4 +66,6 @@
 - [Julien] : Je ne suis pas fan du ! sur les Boolean, je le trouve peux lisible, je préfère utiliser des expressions plus expressive (quitte à utiliser "== false")
 - [Julien] : Utiliser des templates twirl pour la génération d'email ?
 - [Julien] : J'aime bien limité le nombre de fichiers (et avoir des petits fichiers aussi ;)
+- [Julien] : Guidelines en fichier doc sur le repo pour faire des PR ?
+- [Julien] : Le javascript pour Internet Explorer 11 est contraint pas d'es6, il doit y avoir des ";" à la fin de toutes les instructions
 
