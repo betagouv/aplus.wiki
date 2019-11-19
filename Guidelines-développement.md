@@ -69,4 +69,5 @@
 - [Julien] : Guidelines en fichier doc sur le repo pour faire des PR ?
 - [Julien] : Le javascript pour Internet Explorer 11 est contraint pas d'es6, il doit y avoir des ";" à la fin de toutes les instructions (Il faut faire attention)
 - [Julien] : Utiliser webjar pour l'import de lib externe (CSS ou JS) : https://www.webjars.org/ (ça peut importer du NPM)
-
+- [Julien] : Définir des class CSS sur le rendu que l'on veut et non faire du CSS sur l'objet métier. (je ne sais si c'est clair
+- [Julien] : Eviter d'écrire du CSS sur un id (plutôt utiliser des classes)
