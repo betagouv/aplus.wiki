@@ -46,4 +46,4 @@
 > Fichiers statics servi par l'application accessible par tout internet
 
 `test`
-> Test de l'application
+> Tests de l'application utilisant Specs. Privilégier les tests finaux (in browser)
