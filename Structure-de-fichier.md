@@ -11,12 +11,12 @@
 > Controller Play, manipule les requêtes, vérifie les entrées et utilisent les Services pour récupérer de l'info ou en stocker [Action](https://www.playframework.com/documentation/2.7.x/ScalaActions#Controllers-are-action-generators)
 
 `app/csv` 
-> :warning:   à voir si ça rendre dans le modèle
+> :warning: à voir si ça rendre dans le modèle (peut-être dans un sous-repertoire ou en le redécoupant ?)
 
 `app/extentions`
 > Utilitaires (autonome, ne connais pas le reste du code, ne stockant pas de données)
 > :warning: A renommer en utilitaire ? 
-> Les operateurs ne fite pas dans le modèle 
+> Les opérateurs ne matchent pas dans le modèle. Il y a des méthodes qui utilisent le modèle.
 
 `app/forms`
 > à voir si ça rendre dans le modèle sinon à redistribuer ou changer 
@@ -34,7 +34,7 @@
 > Vu de l'applications, s'occupe du rendu. Voir doc Play [Template](https://www.playframework.com/documentation/2.7.x/ScalaTemplates)
 
 `bin`
-> old, il faudrait surement mettre ça dans script
+> :warning: old, il faudrait surement mettre ça dans script
 
 `scripts`
 > scripts à utiliser en local ou pour le déployement
