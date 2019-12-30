@@ -35,11 +35,13 @@
 | Le système est indisponible suite à un déni de service | Gestion de la charge sur l’interface Openshift fournit par Atos Worldline <br> Protection DDOS par Atos Worldline |
 | Un attaquant externe accède à des informations confidentielles en exploitant une faille | Mesure de sécurisation des serveurs prise par Atos Worldline <br>  Chiffrement de l’espace disque par Atos Worldline |
 | Un administrateur abuse de sa position ou se fait voler son accès | Les infos usagers et données personnelles ne sont pas visible des administrateurs |
-| Usurpation de droits interne à l’application pour récupérer des données | Renforcement des droits d'accès de chaque utilisateur en concordant avec les besoins métier des utilisateurs |
+| Usurpation de droits interne à l’application pour récupérer des données | Renforcement des droits d'accès de chaque utilisateur en concordant avec les besoins métier des utilisateurs. <br> Les demandes clôturés depuis un mois ne sont plus visible. |
+| Un attaquant exploite une faille de sécurité d'une dépendance de l'application | Snyk.io analyse les dépendances automatiquement et signalement les failles de sécurités.<br> scala-steward surveille et propose la mise à jour des dépendances |
+
+
 
 | Risque | Mesure identifiée (à mettre en place) |
 | ---- | ---- |
 | Un administrateur système se fait voler ses accès | Ajout d'un double facteur d'authentification pour les administrateurs (Envoi d'un code par SMS) |
-| Usurpation de droits interne à l’application pour récupérer des données | Renforcement des droits d'accès de chaque utilisateur en concordant avec les besoins métier des utilisateurs |
 | Un numéro NIR est réutilisé | Donner accès aux numéros NIR que pour les agents de la CPAM et la CNAV |
 | La base de donnée est attaquée | Suppression des données privées 1 mois après la clôture du dossier <br> Limiter à 6 mois le délai maximum qu’un dossier peut rester ouvert |
