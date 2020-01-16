@@ -71,7 +71,7 @@ Note
 | Voir les stats globale détaillé               | ✔ | ✖ | ✖ | ✖ | ✖ | ✖ |
 | Voir les stats de la zone                     | ✔ | ✔ | ✖ | ✖ | ✖ | ✖ |
 | Voir les stats du groupe                      | ✔ | ✔ | ✔ | ✖ | ✖ | ✖ |
-| Voir les stats globale agrégé                 | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| Voir les stats globale agrégé :construction:              | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 
 - :construction: : Fonctionnalités à venir
 - :warning: Fonctionnalités sensible pouvant conduire à accéder à des données personnelles d'usager
