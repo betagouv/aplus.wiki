@@ -51,27 +51,27 @@ Note
 | Répondre à une demande                        | ✖ | ✖ | ✖ | ✔ | ✔ | ✔ |
 | Inviter un expert sur une demande :warning:           | ✖ | ✖ | ✖ | ✔ | ✔ | ✖ |
 | Inviter une administration sur une demande :warning:  | ✖ | ✖ | ✖ | ✖ | ✔ | ✔ |
-| Ajouter une pièce jointe       | ✖ | ✖ | ✖ | ✖ | ✔ | ✖ |
-| Supprimer une pièce jointe :construction:     | ✖ | ✖ | ✖ | ✖ | ✔ | ✖ |
-| Voir une pièce jointe         | ✖ | ✖ | ✖ | ✖ | ✔ | ✖ |
+| Ajouter une pièce jointe       | ✖ | ✖ | ✖ | ✔ | ✔ | ✖ |
+| Supprimer une pièce jointe :construction:     | ✖ | ✖ | ✖ | ✖ | ✖ | ✖ |
+| Voir une pièce jointe         | ✖ | ✖ | ✖ | ✔ | ✔ | ✖ |
 | **Utilisateurs**|Admin Général|Admin Zone|Respo Groupe|Aidant|Agent|Expert|
 | Ajouter un utilisateur dans l'un de ses groupes | ✔ | ✔ | ✔ | ✖ | ✖ | ✖ |
 | Nommer un utilisateur aidant                  | ✔ | ✔ | ✔ | ✖ | ✖ | ✖ |
 | Nommer un utilisateur agent                   | ✔ | ✔ | ✔ | ✖ | ✖ | ✖ |
 | Nommer un utilisateur expert                  | ✔ | ✖ | ✖ | ✖ | ✖ | ✖ |
-| Nommer un administrateur de groupe            | ✔ | ✔ | ✖ | ✖ | ✖ | ✖ |
+| Nommer un responsable de groupe            | ✔ | ✔ | ✔ | ✖ | ✖ | ✖ |
 | Nommer un administrateur de zone              | ✔ | ✖ | ✖ | ✖ | ✖ | ✖ |
 | Modifier la qualité et le nom d'un utilisateur| ✔ | ✔ | ✔ | ✖ | ✖ | ✖ |
 | Modifier l'adresse email d'un utilisateur :warning:   | ✔ | ✖ | ✖ | ✖ | ✖ | ✖ |
 | Désactiver un utilisateur d'un de ses groupe :construction: | ✔ | ✔ | ✔ | ✖ | ✖ | ✖ |
 | Réactiver un utilisateur :construction:                      | ✔ | ✔ | ✔ | ✖ | ✖ | ✖ |
-| Supprimer un utilisateur :construction:                     | ✖ | ✖ | ✖ | ✖ | ✖ | ✖ |
+| Supprimer un utilisateur inactif                     | ✔  | ✖ | ✖ | ✖ | ✖ | ✖ |
 | Créer un groupe d'utilisateur                 | ✔ | ✔ | ✖ | ✖ | ✖ | ✖ |
 | **Stats**|Admin Général|Admin Zone|Respo Groupe|Aidant|Agent|Expert|
 | Voir les stats globale détaillé               | ✔ | ✖ | ✖ | ✖ | ✖ | ✖ |
 | Voir les stats de la zone                     | ✔ | ✔ | ✖ | ✖ | ✖ | ✖ |
-| Voir les stats du groupe                      | ✔ | ✔ | ✔ | ✖ | ✖ | ✖ |
-| Voir les stats globale agrégé :construction:              | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+| Voir les stats du groupe                      | ✔ | ✔ | ✔ | ✔ | ✔ | ✖ |
+| Voir les stats public agrégé                  | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
 
 - :construction: : Fonctionnalités à venir
 - :warning: Fonctionnalités sensible pouvant conduire à accéder à des données personnelles d'usager
