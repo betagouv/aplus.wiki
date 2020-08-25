@@ -10,6 +10,10 @@ GRANT USAGE ON SCHEMA public TO metabase;
 GRANT SELECT ON event TO metabase;
 GRANT SELECT ON "user" TO metabase;
 GRANT SELECT ON user_group TO metabase;
+GRANT SELECT ON answer_metadata TO metabase;
+GRANT SELECT ON application_metadata TO metabase;
+GRANT SELECT ON login_token_metadata TO metabase;
+GRANT SELECT ON mandat_metadata TO metabase;
 ```
 
 
