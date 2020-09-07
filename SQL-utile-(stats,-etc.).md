@@ -14,6 +14,8 @@ GRANT SELECT ON answer_metadata TO metabase;
 GRANT SELECT ON application_metadata TO metabase;
 GRANT SELECT ON login_token_metadata TO metabase;
 GRANT SELECT ON mandat_metadata TO metabase;
+GRANT SELECT ON area TO metabase;
+GRANT SELECT ON organisation TO metabase;
 ```
 
 
