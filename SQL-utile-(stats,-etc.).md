@@ -16,6 +16,10 @@ GRANT SELECT ON login_token_metadata TO metabase;
 GRANT SELECT ON mandat_metadata TO metabase;
 GRANT SELECT ON area TO metabase;
 GRANT SELECT ON organisation TO metabase;
+GRANT SELECT ON user_group_is_invited_on_application TO metabase;
+GRANT SELECT ON user_is_invited_on_application TO metabase;
+GRANT SELECT ON user_is_in_user_group TO metabase;
+GRANT SELECT ON user_group_is_in_area TO metabase;
 ```
 
 
