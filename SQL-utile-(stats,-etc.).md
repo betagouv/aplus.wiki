@@ -20,6 +20,7 @@ GRANT SELECT ON user_group_is_invited_on_application TO metabase;
 GRANT SELECT ON user_is_invited_on_application TO metabase;
 GRANT SELECT ON user_is_in_user_group TO metabase;
 GRANT SELECT ON user_group_is_in_area TO metabase;
+GRANT SELECT ON signup_request TO metabase;
 ```
 
 
