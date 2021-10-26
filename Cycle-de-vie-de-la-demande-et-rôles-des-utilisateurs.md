@@ -8,7 +8,7 @@ Notes
 
 ## Listes des rôles
 
-[voir ici](../../blob/master/docs/authorization.md)
+[voir ici](../blob/master/docs/authorization.md)
 
 ### Opérationnel
 Administrateur système
